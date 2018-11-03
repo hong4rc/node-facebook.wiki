@@ -1,0 +1,35 @@
+# node-facebook wiki!
+
+## API
+* getAppState
+* addUserToGroup
+* changeArchivedStatus
+* changeBio
+* changeBlockedStatus
+* changeNickname
+* changeThreadColor
+* changeThreadEmoji
+* createPoll
+* deleteMessage
+* deleteThread
+* followProfile
+* forwardAttachment
+* getFriendList
+* getUserInfo
+* handleMessageRequest
+* markAsRead
+* markAsReadAll
+* markReadNotifications
+* muteThread
+* removeFriend
+* removeUserFromGroup
+* sendTyping
+* setAdminsForGroup
+* setApprovalGroup
+* setMessageReaction
+* setTitle
+* subFollow
+* getCurrentUserId
+* getEmojiUrl
+* listen
+* sendMessage
