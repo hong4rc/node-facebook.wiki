@@ -36,9 +36,12 @@
   * `#a695c7`,
 
 * `changeThreadEmoji(emoji, threadId)`
-
+  * `emoji`: example 👌
   
 * `createPoll(title, threadId, options)`
+  * `title`: question
+  * `options`: object, key is answer, value is you choose it or not (`true`/ `false`)
+  * Example:
 
   
 * `deleteMessage(messageIds)`
