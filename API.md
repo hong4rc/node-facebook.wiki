@@ -42,16 +42,22 @@
   * `title`: question
   * `options`: object, key is answer, value is you choose it or not (`true`/ `false`)
   * Example:
+  ````js
+  api.createPoll("This is good mudole ?", "000000000000000", {
+      "Sure: true,
+      "I don't think that": false
+  });
+  ````
 
   
 * `deleteMessage(messageIds)`
-
+  * `messageIds`: list id of message to delete
   
 * `deleteThread(ids)`
+  * `ids`: list id of thread to delete all message
 
-  
-* `followProfile(userId, isFollow = true)`
-
+* `followProfile(userId, isFollow)`
+  * `isFollow`: default is `true`
   
 * `forwardAttachment(attachmentId, threadIds)`
 
