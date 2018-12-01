@@ -1,3 +1,5 @@
+I will update wiki soon.
+
 **`threadId`** is id of `user` or `group chat`
 
 * `getAppState()`
@@ -44,7 +46,7 @@
   * Example:
   ````js
   api.createPoll("This is good mudole ?", "000000000000000", {
-      "Sure: true,
+      "Sure": true,
       "I don't think that": false
   });
   ````
