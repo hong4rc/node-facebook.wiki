@@ -1,4 +1,4 @@
-I will update wiki soon.
+**I will update wiki soon.**
 
 **`threadId`** is id of `user` or `group chat`
 
